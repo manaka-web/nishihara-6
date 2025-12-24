@@ -1,0 +1,68 @@
+{
+  "scenes": [
+    {
+      "filename": "こっこのおべんじょ (カスタム).jpg",
+      "name": "こっこのおべんじょ (カスタム).jpg",
+      "fullpath": "C:/Users/眞仲亜周/Documents/qqqqqqqqqqqq/scenes/こっこのおべんじょ (カスタム).jpg",
+      "hotspots": [],
+      "initialView": {
+        "yaw": 0.5610609788940657,
+        "pitch": 1.5707963267948966,
+        "fov": 1.3187981163193627
+      },
+      "view": {
+        "yaw": 0.6856256644413357,
+        "pitch": 1.5707963267948966,
+        "fov": 1.3187981163193627
+      }
+    },
+    {
+      "filename": "こっこまえ (カスタム).jpg",
+      "name": "こっこまえ (カスタム).jpg",
+      "fullpath": "C:/Users/眞仲亜周/Documents/qqqqqqqqqqqq/scenes/こっこまえ (カスタム).jpg",
+      "hotspots": [],
+      "initialView": {
+        "yaw": 0.0918477328306384,
+        "pitch": 1.5707963267948966,
+        "fov": 1.3187981163193627
+      },
+      "view": {
+        "yaw": 0.5651935379102682,
+        "pitch": 1.5707963267948966,
+        "fov": 1.3187981163193627
+      }
+    },
+    {
+      "filename": "西原七丁目 (カスタム).jpg",
+      "name": "西原七丁目 (カスタム).jpg",
+      "fullpath": "C:/Users/眞仲亜周/Documents/qqqqqqqqqqqq/scenes/西原七丁目 (カスタム).jpg",
+      "hotspots": [],
+      "initialView": {
+        "yaw": -2.320063603811164,
+        "pitch": 1.5707963267948966,
+        "fov": 1.3187981163193627
+      },
+      "view": {
+        "yaw": -2.239398786438505,
+        "pitch": 1.5707963267948966,
+        "fov": 1.3187981163193627
+      }
+    },
+    {
+      "filename": "日下さんの住処まえ (カスタム).jpg",
+      "name": "日下さんの住処まえ (カスタム).jpg",
+      "fullpath": "C:/Users/眞仲亜周/Documents/qqqqqqqqqqqq/scenes/日下さんの住処まえ (カスタム).jpg",
+      "hotspots": [],
+      "initialView": {
+        "yaw": 2.142495660934622,
+        "pitch": 1.5707963267948966,
+        "fov": 1.3187981163193627
+      },
+      "view": {
+        "yaw": 2.142495660934622,
+        "pitch": 1.5707963267948966,
+        "fov": 1.3187981163193627
+      }
+    }
+  ]
+}
